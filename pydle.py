@@ -25,7 +25,8 @@ def show():
           "brown": "🟫",
           "blue": "🟦",
           "pink": "🟥",
-          "purple": "🟪",}
+          "purple": "🟪",
+          "navy": "🟦",}
     for row in grid:
         line = []
         for e, c in row:

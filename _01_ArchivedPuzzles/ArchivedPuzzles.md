@@ -37,3 +37,17 @@ Pydle #271 </br>
 Attempts: 20 </br>
 Characters: 249/250 </br>
 https://pydle.net/ </br>
+
+---
+### Pinwheel
+
+Pydle #278 </br>
+⬜⬜🟦⬜⬜ </br>
+⬜🟥🟦🟦⬜ </br>
+🟥🟥🟨🟩🟩 </br>
+⬜🟪🟪🟩⬜ </br>
+⬜⬜🟪⬜⬜ </br>
+
+Attempts: 10 </br>
+Characters: 235/250 </br>
+https://pydle.net/ </br>
