@@ -51,3 +51,16 @@ Pydle #278 </br>
 Attempts: 10 </br>
 Characters: 235/250 </br>
 https://pydle.net/ </br>
+
+---
+### Snail
+Pydle #268  </br>
+⬛⬜⬛⬜⬜  </br>
+⬜🟧⬜⬜🟫 </br>
+⬜🟨⬜🟫🟫 </br>
+⬜🟨🟫🟫🟫 </br>
+⬜🟨🟨🟨🟨 </br>
+
+Attempts: 47 </br>
+Characters: 236/250  </br>
+https://pydle.net/ </br>
