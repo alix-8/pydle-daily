@@ -77,3 +77,16 @@ Pydle #167 </br>
 Attempts: 9 </br>
 Characters: 172/250 </br>
 https://pydle.net/ </br>
+
+---
+## Pharaoh
+Pydle #174  </br>
+🟦🟨🟦⬜🟫  </br>
+🟨🟧⬛⬜🟫  </br>
+🟦🟧🟧⬜🟫  </br>
+🟨🟧⬜⬜🟫  </br>
+🟦🟦🟦🟦🟫  </br>
+
+Attempts: 11  </br>
+Characters: 207/250  </br>
+https://pydle.net/  </br>
