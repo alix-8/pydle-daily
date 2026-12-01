@@ -20,9 +20,9 @@ Pydle #261 </br>
 🟨🟨🟨🟨🟨 </br>
 ⬛⬛🟨⬛⬛ </br>
 
-Attempts: 11
-Characters: 145/250
-https://pydle.net/
+Attempts: 11  </br>
+Characters: 145/250  </br>
+https://pydle.net/  </br>
 
 ---
 ### Lungs
@@ -79,7 +79,7 @@ Characters: 172/250 </br>
 https://pydle.net/ </br>
 
 ---
-## Pharaoh
+### Pharaoh
 Pydle #174  </br>
 🟦🟨🟦⬜🟫  </br>
 🟨🟧⬛⬜🟫  </br>
@@ -89,4 +89,18 @@ Pydle #174  </br>
 
 Attempts: 11  </br>
 Characters: 207/250  </br>
+https://pydle.net/  </br>
+
+---
+
+### Dog
+Pydle #28 </br>
+⬜⬜⬜⬜⬜  </br>
+⬜⬜⬜🟫⬜  </br>
+⬜🟫🟫⬛🟫  </br>
+🟫🟫🟫🟫⬜  </br>
+⬜🟫⬜🟫⬜  </br>
+
+Attempts: 8  </br>
+Characters: 186/250  </br>
 https://pydle.net/  </br>
