@@ -64,3 +64,16 @@ Pydle #268  </br>
 Attempts: 47 </br>
 Characters: 236/250  </br>
 https://pydle.net/ </br>
+
+---
+### Dinosaur
+Pydle #167 </br>
+⬛🟩⬜⬜⬜ </br>
+🟩⬜⬜⬜⬜ </br> 
+🟨🟩🟩🟩🟩 </br>
+🟨🟩🟩🟩🟩 </br>
+⬜🟩⬜⬜🟩 </br>
+
+Attempts: 9 </br>
+Characters: 172/250 </br>
+https://pydle.net/ </br>
