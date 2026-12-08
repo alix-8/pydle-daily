@@ -104,3 +104,16 @@ Pydle #28 </br>
 Attempts: 8  </br>
 Characters: 186/250  </br>
 https://pydle.net/  </br>
+
+---
+### Ribbon
+Pydle #287 </br>
+⬜🟥🟥🟥⬜ </br>
+⬜🟥⬜🟥⬜ </br>
+⬜⬜🟥⬜⬜ </br>
+⬜🟥⬜🟥⬜ </br>
+🟥⬜⬜⬜🟥 </br>
+
+Attempts: 11 </br>
+Characters: 182/250 </br>
+https://pydle.net/ </br>
