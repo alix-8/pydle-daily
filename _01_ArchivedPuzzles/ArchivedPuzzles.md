@@ -117,3 +117,18 @@ Pydle #287 </br>
 Attempts: 11 </br>
 Characters: 182/250 </br>
 https://pydle.net/ </br>
+
+---
+
+### Info
+
+Pydle #286  </br>
+⬜⬛🟦⬛⬜  </br>
+⬛⬜⬜⬜⬛  </br>
+⬛⬜🟦⬜⬛  </br>
+⬛⬜🟦⬜⬛  </br>
+⬜⬛🟦⬛⬜  </br>
+
+Attempts: 33  </br>
+Characters: 198/250  </br>
+https://pydle.net/  </br>
