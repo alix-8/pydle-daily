@@ -132,3 +132,18 @@ Pydle #286  </br>
 Attempts: 33  </br>
 Characters: 198/250  </br>
 https://pydle.net/  </br>
+
+---
+
+### Top Hat
+
+Pydle #289 </br>
+⬜⬛⬛⬛⬜ </br>
+⬜⬛⬛⬛⬜ </br>
+⬜🟨🟨🟨⬜ </br>
+⬜⬛⬛⬛⬜ </br>
+⬛⬛⬛⬛⬛ </br>
+
+Attempts: 15 </br>
+Characters: 174/250 </br>
+https://pydle.net/ </br>
