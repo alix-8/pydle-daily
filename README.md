@@ -75,3 +75,4 @@ The [pydle game](https://pydle.net/) has a built in function `pydle( x, y, Emoji
 ## References or Materials
 - [Pydle](https://pydle.net/)
 - [pydle-public repo by anyhotcountry](https://github.com/anyhotcountry/pydle-public)
+- [MakeBead](https://makebead.com/maker/pixel-art-editor/) (I used this to conceptualize the patterns that I created before coding)
