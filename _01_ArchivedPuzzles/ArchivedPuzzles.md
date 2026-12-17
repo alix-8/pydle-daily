@@ -160,3 +160,18 @@ Pydle #1  </br>
 Attempts: 23  </br>
 Characters: 117/250  </br>
 https://pydle.net/  </br>
+
+---
+
+### Ewe
+
+Pydle #293 </br>
+⬛⬜⬜⬜⬛ </br>
+🟧⬜⬜⬜🟧 </br>
+⬜⬛⬜⬛⬜ </br>
+⬜⬜⬜⬜⬜ </br>
+⬜⬜⬜⬜⬜ </br>
+
+Attempts: 14 </br>
+Characters: 173/250 </br>
+https://pydle.net/ </br>
