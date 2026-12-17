@@ -147,3 +147,16 @@ Pydle #289 </br>
 Attempts: 15 </br>
 Characters: 174/250 </br>
 https://pydle.net/ </br>
+
+---
+### Tree
+Pydle #1  </br>
+⬛⬛🟩⬛⬛  </br>
+⬛🟩🟩🟩⬛  </br>
+⬛🟩🟩🟩⬛  </br>
+⬛⬛🟫⬛⬛  </br>
+⬛⬛🟫⬛⬛  </br>
+
+Attempts: 23  </br>
+Characters: 117/250  </br>
+https://pydle.net/  </br>
