@@ -49,3 +49,13 @@ https://pydle.net/?id=RUZ-QOS </br>
 ⬛🟫⬜⬜⬜ </br>
 194 characters used </br>
 https://pydle.net/?id=KAR-WUG </br>
+
+---
+### Hibiscus
+🟦🟦🟥🟦🟨 </br>
+🟦🟥🟥🟥🟦 </br>
+🟥🟥🟥🟥🟥 </br>
+🟦🟥🟥🟥🟦 </br>
+🟦🟦🟥🟦🟦 </br>
+204 characters used </br>
+https://pydle.net/?id=KOS-HUJ  </br>
