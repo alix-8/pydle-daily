@@ -20,10 +20,25 @@ https://pydle.net/?id=NAK-DYX </br>
 
 ---
 ### Orange Cat
-🟧 ⬜ ⬜ ⬜ 🟧 </br>
-🟧 🟧 🟧 🟧 🟧 </br>
-🟧 ⬛ 🟧 ⬛ 🟧 </br>
-🟧 🟨 🟫 🟨 🟧 </br>
-🟧 🟧 🟧 🟧 🟧 </br>
+🟧⬜⬜⬜🟧 </br>
+🟧🟧🟧🟧🟧 </br>
+🟧⬛🟧⬛🟧 </br>
+🟧🟨🟫🟨🟧 </br>
+🟧🟧🟧🟧🟧 </br>
 157 characters used  </br>
 https://pydle.net/?id=RAG-MEX </br>
+
+---
+### Neptune
+⬛⬛⬛⬛⬛ </br>
+⬛🟦🟦🟦⬛ </br>
+⬛🟦🟦🟦⬛ </br>
+⬛🟦🟦🟦⬛ </br>
+⬛⬛⬛⬛⬛ </br>
+
+145 characters used </br>
+Featured as Pydle #298 </br>
+https://pydle.net/?id=RUZ-QOS </br>
+
+---
+### Pencil

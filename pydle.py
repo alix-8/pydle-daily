@@ -33,5 +33,5 @@ def show():
         for e, c in row:
             cell = e or sq.get(c, "?")
             wide = len(cell) > 1 or unicodedata.east_asian_width(cell) in "WF"
-            line.append(cell if wide else cell + " ")
+            line.append(cell if wide else cell + "")
         print(" ".join(line))
