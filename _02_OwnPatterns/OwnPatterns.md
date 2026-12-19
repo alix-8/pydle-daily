@@ -59,3 +59,13 @@ https://pydle.net/?id=KAR-WUG </br>
 🟦🟦🟥🟦🟦 </br>
 204 characters used </br>
 https://pydle.net/?id=KOS-HUJ  </br>
+
+---
+### Electric Fan
+⬜⬛⬛⬛⬜
+⬜⬛⬜⬛⬜
+⬜⬛⬛⬛⬜
+⬜⬜⬛⬜⬜
+⬜⬛⬛⬛⬜
+213 characters used </br>
+https://pydle.net/?id=GYZ-CER </br>
