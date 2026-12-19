@@ -62,10 +62,20 @@ https://pydle.net/?id=KOS-HUJ  </br>
 
 ---
 ### Electric Fan
-⬜⬛⬛⬛⬜
-⬜⬛⬜⬛⬜
-⬜⬛⬛⬛⬜
-⬜⬜⬛⬜⬜
-⬜⬛⬛⬛⬜
+⬜⬛⬛⬛⬜  </br>
+⬜⬛⬜⬛⬜ </br>
+⬜⬛⬛⬛⬜ </br>
+⬜⬜⬛⬜⬜ </br>
+⬜⬛⬛⬛⬜ </br>
 213 characters used </br>
 https://pydle.net/?id=GYZ-CER </br>
+
+---
+### Leaf on water
+🟦🟦🟦🟦🟦  </br>
+🟦🟦🟩🟩🟦  </br>
+🟦🟩🟩🟩🟦  </br>
+🟦🟩🟩🟦🟦  </br>
+🟩🟦🟦🟦🟦  </br>
+232 characters used  </br>
+https://pydle.net/?id=PUV-FUF </br>
