@@ -99,3 +99,13 @@ https://pydle.net/?id=XAK-NEX </br>
 🟨⬜🟨⬜🟨 </br>
 155 characters used </br>
 https://pydle.net/?id=WEL-WIM  </br>
+
+---
+### Watermelon Slice
+⬛⬛🟥⬛⬛ </br>
+⬛🟥🟥🟥⬛ </br>
+🟥🟥🟥🟥🟥 </br>
+🟩🟥🟥🟥🟩 </br>
+⬛🟩🟩🟩⬛ </br>
+166 characters used </br>
+https://pydle.net/?id=COG-FAH </br>
