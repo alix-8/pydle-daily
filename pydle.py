@@ -21,6 +21,7 @@ def show():
           "red": "🟥",
           "maroon": "🟥",
           "green": "🟩",
+          "lime": "🟩",
           "orange": "🟧",
           "yellow": "🟨",
           "brown": "🟫",
