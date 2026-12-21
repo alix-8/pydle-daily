@@ -79,3 +79,23 @@ https://pydle.net/?id=GYZ-CER </br>
 🟩🟦🟦🟦🟦  </br>
 232 characters used  </br>
 https://pydle.net/?id=PUV-FUF </br>
+
+---
+### Sunset
+🟦🟦🟦🟦🟦 </br>
+🟦🟧🟧🟧🟦 </br>
+🟦🟧🟨🟧🟦 </br>
+🟦🟦🟦🟦🟦 </br>
+🟦🟦🟦🟦🟦 </br>
+145 characters used </br>
+https://pydle.net/?id=XAK-NEX </br>
+
+---
+### Sun
+🟨⬜🟨⬜🟨 </br>
+⬜🟨🟨🟨⬜ </br>
+🟨🟨🟧🟨🟨 </br>
+⬜🟨🟨🟨⬜ </br>
+🟨⬜🟨⬜🟨 </br>
+155 characters used </br>
+https://pydle.net/?id=WEL-WIM  </br>
