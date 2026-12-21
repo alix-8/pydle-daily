@@ -119,3 +119,13 @@ https://pydle.net/?id=COG-FAH </br>
 ⬛🟧🟧🟧⬛ </br>
 150 characters used </br>
 https://pydle.net/?id=KAD-FID </br>
+
+---
+### Vision
+⬛⬛⬛⬛⬛ </br>
+⬛🟥🟡🟥⬛ </br>
+⬛▫️🟥▫️⬛ </br>
+⬛🟥🟥🟥⬛ </br>
+⬛⬛⬛⬛⬛ </br>
+166 characters used </br>
+https://pydle.net/?id=REX-GAZ </br>
