@@ -16,7 +16,7 @@ def show():
           " ": "⬛",
           "white": "⬜",
           "gray": "⬛",
-          "zinc": "⬜",
+          "zinc": "⬛",
           "slate": "🟦", 
           "red": "🟥",
           "maroon": "🟥",
