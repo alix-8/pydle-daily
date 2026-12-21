@@ -109,3 +109,13 @@ https://pydle.net/?id=WEL-WIM  </br>
 ⬛🟩🟩🟩⬛ </br>
 166 characters used </br>
 https://pydle.net/?id=COG-FAH </br>
+
+---
+### Scarlet Witch
+🟥⬛⬛⬛🟥  </br>
+🟥🟥🟥🟥🟥  </br>
+🟥🟧🟥🟧🟥 </br>
+🟥🟧🟧🟧🟥 </br>
+⬛🟧🟧🟧⬛ </br>
+150 characters used </br>
+https://pydle.net/?id=KAD-FID </br>
